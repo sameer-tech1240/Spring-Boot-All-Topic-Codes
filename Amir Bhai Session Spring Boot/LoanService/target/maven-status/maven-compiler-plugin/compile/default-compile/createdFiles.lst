@@ -1,0 +1,15 @@
+com\loanservice\dto\LoanPatchDTO.class
+com\loanservice\service\LoanServiceImpl.class
+com\loanservice\controller\LoanController.class
+com\loanservice\entity\Loan$LoanBuilder.class
+com\loanservice\repository\LoanRepository.class
+com\loanservice\enums\LoanType.class
+com\loanservice\dto\LoanDTO.class
+com\loanservice\exception\DuplicateResourceException.class
+com\loanservice\entity\Loan.class
+com\loanservice\exception\GlobalExceptionHandler.class
+com\loanservice\enums\LoanStatus.class
+com\loanservice\config\OpenApiConfig.class
+com\loanservice\service\LoanService.class
+com\loanservice\exception\ResourceNotFoundException.class
+com\loanservice\LoanServiceApplication.class
